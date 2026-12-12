@@ -1,0 +1,6 @@
+{
+  "name": "RGYCSM Computer Education Centre",
+  "description": "Official website for Rajeev Gandhi Youth Computer Saksharta Mission (RGYCSM) learning centres in Karkaria More and Gopalpur More, Birbhum, West Bengal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace https://your-domain.example with your live Netlify or custom domain
+Sitemap: https://your-domain.example/sitemap.xml
